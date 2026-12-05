@@ -1,0 +1,129 @@
+﻿{
+  "medidas": [
+    {
+      "largura": 320,
+      "overflowX": 0,
+      "h1Linhas": 4,
+      "h1Fonte": 24,
+      "h1Sobra": -20,
+      "slide": 134,
+      "pontos": 4
+    },
+    {
+      "largura": 360,
+      "overflowX": 0,
+      "h1Linhas": 4,
+      "h1Fonte": 27,
+      "h1Sobra": -20,
+      "slide": 154,
+      "pontos": 4
+    },
+    {
+      "largura": 375,
+      "overflowX": 0,
+      "h1Linhas": 4,
+      "h1Fonte": 28.1,
+      "h1Sobra": -20,
+      "slide": 162,
+      "pontos": 4
+    },
+    {
+      "largura": 390,
+      "overflowX": 0,
+      "h1Linhas": 4,
+      "h1Fonte": 29.3,
+      "h1Sobra": -20,
+      "slide": 169,
+      "pontos": 4
+    },
+    {
+      "largura": 414,
+      "overflowX": 0,
+      "h1Linhas": 4,
+      "h1Fonte": 30,
+      "h1Sobra": -20,
+      "slide": 181,
+      "pontos": 4
+    },
+    {
+      "largura": 480,
+      "overflowX": 0,
+      "h1Linhas": 3,
+      "h1Fonte": 30,
+      "h1Sobra": -20,
+      "slide": 214,
+      "pontos": 4
+    },
+    {
+      "largura": 520,
+      "overflowX": 0,
+      "h1Linhas": 3,
+      "h1Fonte": 30,
+      "h1Sobra": -20,
+      "slide": 234,
+      "pontos": 4
+    },
+    {
+      "largura": 768,
+      "overflowX": 0,
+      "h1Linhas": 3,
+      "h1Fonte": 30,
+      "h1Sobra": -144,
+      "slide": 152,
+      "pontos": 3
+    },
+    {
+      "largura": 1280,
+      "overflowX": 0,
+      "h1Linhas": 3,
+      "h1Fonte": 30,
+      "h1Sobra": -400,
+      "slide": 152,
+      "pontos": 3
+    }
+  ],
+  "autoAntes": 0,
+  "autoDepois": 362,
+  "pausa": {
+    "antes": 0,
+    "depois": 0
+  },
+  "pontosAtivos": {
+    "ativos": [
+      1
+    ],
+    "scrollLeft": 362,
+    "passo": 362
+  },
+  "imagens": [
+    {
+      "src": "carta-europeia.jpg",
+      "natural": 800
+    },
+    {
+      "src": "cnh-brasileira.jpg",
+      "natural": 800
+    },
+    {
+      "src": "cnh-primeira.jpg",
+      "natural": 800
+    },
+    {
+      "src": "licenca-internacional.jpg",
+      "natural": 800
+    },
+    {
+      "src": "passaporte-europeu.jpg",
+      "natural": 800
+    },
+    {
+      "src": "titulo-residencia.jpg",
+      "natural": 800
+    },
+    {
+      "src": "cidadania.jpg",
+      "natural": 800
+    }
+  ],
+  "logs": []
+}

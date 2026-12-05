@@ -1,0 +1,47 @@
+﻿{
+  "mobile": {
+    "viewport": 390,
+    "docScrollWidth": 390,
+    "overflowX": 0,
+    "h1Linhas": 4,
+    "h1Fonte": "28.08px",
+    "h1Largura": 350,
+    "paginaLargura": 390,
+    "trilhoLargura": 350,
+    "slideLargura": 169,
+    "slideAltura": 169,
+    "ctaAltura": 44,
+    "pontos": 4,
+    "barraAltura": 40,
+    "dataTexto": "01/12/2026",
+    "dataAtributo": "2026-12-01",
+    "imagensLazy": 7,
+    "imagensQuebradas": 1,
+    "razaoImagem": "0.800"
+  },
+  "reduzido": {
+    "inicio": 0,
+    "depois": 0
+  },
+  "desktop": {
+    "viewport": 1280,
+    "docScrollWidth": 1280,
+    "overflowX": 0,
+    "h1Linhas": 3,
+    "h1Fonte": "30px",
+    "h1Largura": 480,
+    "paginaLargura": 520,
+    "trilhoLargura": 480,
+    "slideLargura": 152,
+    "slideAltura": 152,
+    "ctaAltura": 44,
+    "pontos": 3,
+    "barraAltura": 40,
+    "dataTexto": "01/12/2026",
+    "dataAtributo": "2026-12-01",
+    "imagensLazy": 7,
+    "imagensQuebradas": 0,
+    "razaoImagem": "0.800"
+  },
+  "logs": []
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio pelo Mundo — Seus documentos, sem fila</title>
+  <meta name="description" content="Documentos europeus e brasileiros para quem mora na Europa: carta europeia, CNH, passaporte, título de residência e cidadania. Receba primeiro, pague depois.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="img/logo.png" type="image/png" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Trio pelo Mundo">
+  <meta property="og:title" content="Trio pelo Mundo — Seus documentos, sem fila">
+  <meta property="og:description" content="Documentos europeus e brasileiros para quem mora na Europa. Peça em português, receba em casa e só depois pague.">
+  <meta property="og:image" content="img/carta-europeia.jpg">
+  <meta property="og:image:alt" content="Carta de condução europeia portuguesa sobre fundo branco">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="barra-vagas">
+    <p>3 VAGAS DISPONÍVEIS HOJE <span class="barra-vagas__separador" aria-hidden="true">|</span> <time id="data-hoje" datetime=""></time></p>
+  </div>
+
+  <main class="pagina">
+    <p class="faixa">APROVEITE, FAZEMOS ISSO UMA VEZ POR ANO</p>
+
+    <p class="prova">
+      <strong class="prova__numero" id="contador">0</strong>
+      <span class="prova__rotulo">processos concluídos em 2025</span>
+    </p>
+
+    <header class="cabecalho">
+      <a class="cabecalho__marca" href="index.html" aria-label="Trio pelo Mundo — página inicial">
+        <img src="img/logo.png" alt="Trio pelo Mundo" width="44" height="44" decoding="async">
+      </a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <a class="menu__link" href="#sobre">QUEM SOMOS NÓS</a>
+        <a class="menu__link" href="#suporte">SUPORTE</a>
+        <a class="menu__link" href="#parceiro">QUERO SER PARCEIRO</a>
+      </nav>
+    </header>
+
+    <h1 class="chamada">O que você está precisando hoje?</h1>
+
+    <section class="produtos" aria-labelledby="titulo-produtos">
+      <h2 class="sr-only" id="titulo-produtos">Documentos disponíveis</h2>
+
+      <ul class="grade">
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/carta-europeia.jpg" alt="Frente e verso de uma carta de condução europeia portuguesa" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Carta Europeia</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=carta-europeia" data-produto="carta-europeia" data-nome="Carta Europeia" aria-label="Quero a carta europeia de condução">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.8 · 212 avaliações · 1.284 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/cnh-brasileira.jpg" alt="Mão segurando uma CNH brasileira com os selos 100% online e sem voar" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Renovação de CNH</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=cnh-brasileira" data-produto="cnh-brasileira" data-nome="Renovação de CNH" aria-label="Quero renovar a minha CNH brasileira sem ir ao Brasil">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.7 · 489 avaliações · 2.917 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/cnh-primeira.jpg" alt="Mão segurando a primeira via da Carteira Nacional de Habilitação brasileira" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Primeira CNH</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=cnh-primeira" data-produto="cnh-primeira" data-nome="Primeira CNH" aria-label="Quero a primeira via da CNH brasileira">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.9 · 96 avaliações · 640 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/licenca-internacional.jpg" alt="Permissão Internacional para Dirigir emitida pelo Denatran, sobre fundo branco" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Licença Internacional</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=licenca-internacional" data-produto="licenca-internacional" data-nome="Licença Internacional" aria-label="Quero a licença internacional para dirigir">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.6 · 174 avaliações · 1.058 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/passaporte-europeu.jpg" alt="Passaporte europeu cor vinho com o círculo de estrelas da União Europeia" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Passaporte Europeu</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=passaporte-europeu" data-produto="passaporte-europeu" data-nome="Passaporte Europeu" aria-label="Quero o passaporte europeu">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.9 · 611 avaliações · 3.412 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/titulo-residencia.jpg" alt="Cartão de título de residência português seguro na mão" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Título de Residência</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=titulo-residencia" data-produto="titulo-residencia" data-nome="Título de Residência" aria-label="Quero o título de residência europeu">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.7 · 138 avaliações · 874 vendas</p>
+        </li>
+
+        <li class="card">
+          <div class="card__midia">
+            <img src="img/cidadania.jpg" alt="Envelope aberto com documentos e certidão para pedido de cidadania" width="800" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="card__nome">Cidadania Europeia</h3>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+          <a class="cta" href="quiz.html?produto=cidadania" data-produto="cidadania" data-nome="Cidadania Europeia" aria-label="Quero a cidadania europeia">EU QUERO ESSE</a>
+          <p class="card__prova"><span class="card__estrela" aria-hidden="true">★</span> 4.8 · 302 avaliações · 1.963 vendas</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__interno">
+      <div class="rodape__marca">
+        <img src="img/logo.png" alt="Trio pelo Mundo" width="56" height="56" decoding="async">
+      </div>
+
+      <section class="rodape__bloco" id="sobre">
+        <h2 class="rodape__titulo">QUEM SOMOS NÓS</h2>
+        <p class="rodape__texto">Somos um grupo formado por três sócios que vivem entre os Estados Unidos e o Brasil, atuando há mais de 35 anos na papelada brasileira e europeia. Hoje ter contato e gente vale mais que ter dinheiro, e é assim que resolvemos tudo. Por isso fazemos isso uma vez por ano.</p>
+      </section>
+
+      <section class="rodape__bloco" id="parceiro">
+        <h2 class="rodape__titulo">QUERO SER PARCEIRO</h2>
+        <p class="rodape__texto">Indique nossos serviços e ganhe comissão por cada processo concluído. Você manda o nosso site para as pessoas, elas fecham pelo seu contato e você recebe pela indicação. Quanto mais gente, maior o retorno.</p>
+        <p class="rodape__texto">Para saber como funciona e receber o seu link, fala com o suporte.</p>
+        <p class="rodape__link"><a href="#suporte">Falar com o suporte</a></p>
+      </section>
+
+      <section class="rodape__bloco" id="suporte">
+        <h2 class="rodape__titulo">SUPORTE</h2>
+        <ul class="rodape__lista">
+          <li>E-mail <a href="mailto:suporte@triopelomundo.com">suporte@triopelomundo.com</a></li>
+          <li>SAC Brasil <a href="tel:+556130334471">+55 61 3033-4471</a></li>
+          <li>SAC Portugal <a href="tel:+351214470032">+351 21 447 0032</a></li>
+          <li>SAC França <a href="tel:+33184801247">+33 1 84 80 12 47</a></li>
+        </ul>
+        <p class="rodape__nota">Atendimento por telefone, não é WhatsApp.</p>
+        <p class="rodape__nota">SAC das 7h às 17h, horário de Brasília.</p>
+      </section>
+
+      <p class="rodape__copyright">© 2026 Trio pelo Mundo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

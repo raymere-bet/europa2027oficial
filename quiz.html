@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio pelo Mundo — Vamos montar o seu pedido</title>
+  <meta name="description" content="Seis passos rápidos para montar o seu pedido de documento europeu. Você recebe em casa e paga a taxa só no final.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/logo.png" type="image/png" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Trio pelo Mundo">
+  <meta property="og:title" content="Trio pelo Mundo — Vamos montar o seu pedido">
+  <meta property="og:description" content="Responda seis perguntas rápidas e receba o seu documento em casa.">
+  <meta property="og:image" content="img/carta-europeia.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://flagcdn.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script src="dados-paises.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <div class="barra-vagas">
+    <p>Passo <strong id="passo-atual">1</strong> de <span id="total-passos">6</span> — leva 40 segundos</p>
+  </div>
+
+  <main class="pagina">
+    <header class="cabecalho">
+      <a class="cabecalho__marca" href="index.html" aria-label="Trio pelo Mundo — página inicial">
+        <img src="img/logo.png" alt="Trio pelo Mundo" width="44" height="44" decoding="async">
+      </a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <a class="menu__link" href="index.html#sobre">QUEM SOMOS NÓS</a>
+        <a class="menu__link" href="index.html#suporte">SUPORTE</a>
+        <a class="menu__link" href="index.html#parceiro">QUERO SER PARCEIRO</a>
+      </nav>
+
+      <div class="progresso-etapa" id="progresso-etapa">
+        <div class="progresso-etapa__trilho" role="progressbar" aria-hidden="true">
+          <div class="progresso-etapa__preenchimento" id="progresso-preenchimento"></div>
+        </div>
+        <p class="progresso-etapa__rotulo" id="progresso-rotulo">Etapa 1 de 1</p>
+      </div>
+    </header>
+
+    <div class="entregas" id="bloco-entregas" hidden>
+      <h2 class="entregas__titulo">ENTREGAS PELO MUNDO</h2>
+      <div class="entregas__fileiras" id="entregas"></div>
+    </div>
+
+    <h1 class="chamada" id="pergunta" tabindex="-1">Em qual país você mora atualmente?</h1>
+
+    <ol class="pontos" id="pontos" hidden></ol>
+    <p class="sr-only" id="anuncio" aria-live="polite"></p>
+
+    <form class="quiz" id="quiz" novalidate>
+      <section class="etapa" data-etapa="depoimentos" data-pergunta="O que dizem sobre esse serviço">
+        <ul class="comentarios" id="comentarios"></ul>
+
+        <div class="avaliacao" id="avaliacao">
+          <label class="avaliacao__rotulo" for="avaliacao-texto">Deixe a sua avaliação</label>
+          <div class="estrelas" id="estrelas" role="group" aria-label="Nota de 1 a 5 estrelas"></div>
+          <input class="avaliacao__campo" id="avaliacao-texto" type="text" maxlength="140" placeholder="Conte em uma linha como foi">
+          <p class="erro" id="erro-avaliacao" hidden></p>
+          <button class="avaliacao__enviar" id="avaliacao-enviar" type="button">ENVIAR</button>
+        </div>
+
+        <p class="avaliacao__feito" id="avaliacao-feito" hidden>Avaliação enviada. Será publicada em até 2 dias.</p>
+
+        <aside class="aviso-importante">
+          <h2 class="aviso-importante__titulo">AVISO IMPORTANTE — LEIA ANTES DE CONTINUAR</h2>
+          <p class="aviso-importante__texto"><strong>HOJE, TER CONTATO VALE MAIS QUE TER DINHEIRO.</strong> Qualquer pessoa com dinheiro abre uma escola de condução. Nós não somos donos de escola: nós conhecemos os donos. Temos amigos advogados no Brasil e na Europa, gente dentro de órgãos públicos, e é isso que destrava processo que sozinho você não destrava.</p>
+          <p class="aviso-importante__texto">É por isso que fazemos poucos por ano, e só com quem a gente consegue atender direito.</p>
+        </aside>
+      </section>
+
+      <section class="etapa" data-etapa="pais" data-pergunta="Em qual país você mora atualmente?" hidden>
+        <div class="busca">
+          <label class="sr-only" for="busca-pais">Buscar país</label>
+          <input id="busca-pais" type="search" placeholder="Buscar país" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        </div>
+        <ul class="paises" id="lista-paises"></ul>
+        <p class="vazio" id="sem-pais" hidden>Nenhum país encontrado.</p>
+      </section>
+
+      <section class="etapa" data-etapa="situacao" data-pergunta="Qual é a sua situação de documentação no país onde mora?" hidden>
+        <div class="opcoes" id="opcoes-situacao" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="trabalho" data-pergunta="Você trabalha no país onde mora?" hidden>
+        <div class="opcoes" id="opcoes-trabalho" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="tempo" data-pergunta="Há quanto tempo você dirige?" hidden>
+        <div class="opcoes" id="opcoes-tempo" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="acidente" data-pergunta="Já se envolveu em acidente de trânsito?" hidden>
+        <div class="opcoes" id="opcoes-acidente" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="cnh" data-pergunta="Você já tem CNH de algum país?" hidden>
+        <div class="opcoes" id="opcoes-cnh" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="negado" data-pergunta="Você já teve um pedido negado antes?" hidden>
+        <div class="opcoes" id="opcoes-negado" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="prazo" data-pergunta="Em quanto tempo você precisa do documento?" hidden>
+        <div class="opcoes" id="opcoes-prazo" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="categoria" data-pergunta="Qual categoria você quer habilitar?" hidden>
+        <div class="opcoes" id="opcoes-categoria" role="group" aria-labelledby="pergunta"></div>
+      </section>
+
+      <section class="etapa" data-etapa="contato" data-pergunta="Como podemos falar com você?" hidden>
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" maxlength="80" placeholder="Como está no documento">
+          <p class="erro" id="erro-nome" hidden></p>
+        </div>
+
+        <div class="campo">
+          <label for="telefone">WhatsApp ou telefone</label>
+          <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="22" placeholder="+351 912 345 678">
+          <p class="erro" id="erro-telefone" hidden></p>
+        </div>
+      </section>
+
+      <section class="etapa etapa--pagamento" data-etapa="taxa" data-pergunta="Como funciona o pagamento" hidden>
+        <h2 class="pagamento__titulo">VOCÊ PAGA SÓ QUANDO RECEBER</h2>
+        <p class="pagamento__texto">Nada de pagar o serviço adiantado. A única coisa agora é a taxa de 15 € da intermediação. O resto só quando o documento chegar na sua casa.</p>
+      </section>
+
+      <section class="etapa" data-etapa="transparencia" hidden>
+        <img class="transparencia__img" src="img/transparencia.jpg" alt="Sócios conferindo documentos à mão sobre uma mesa" width="1440" height="1080" decoding="async">
+        <h2 class="transparencia__titulo">NOSSO SERVIÇO É ÚNICO</h2>
+        <p class="transparencia__texto">Não somos esteira de fábrica. São três sócios, mais de 35 anos de papelada e um número limitado de processos por ano. Fazemos poucas vezes no ano, justamente para não chamar atenção e conseguir entregar com calma.</p>
+      </section>
+
+      <section class="etapa" data-etapa="revisao" data-pergunta="Revise o seu pedido" hidden>
+        <div class="resumo-produto">
+          <div class="card__midia">
+            <img id="resumo-img" src="img/carta-europeia.jpg" alt="" width="800" height="800" decoding="async">
+          </div>
+          <h2 class="card__nome" id="resumo-produto">—</h2>
+          <p class="card__selo">Pague quando receber na sua casa</p>
+        </div>
+
+        <dl class="resumo" id="resumo"></dl>
+      </section>
+
+      <p class="reacao" id="reacao" aria-live="polite" hidden></p>
+      <p class="aviso" id="aviso" role="alert" hidden></p>
+
+      <div class="nav">
+        <button class="voltar" id="voltar" type="button" hidden>Voltar</button>
+        <button class="cta" id="continuar" type="submit">CONTINUAR</button>
+      </div>
+    </form>
+
+    <section class="verificacao" id="verificacao" hidden>
+      <div class="carregando" id="carregando">
+        <p class="carregando__texto" id="carregando-texto"></p>
+        <div class="progresso-fino" id="progresso" role="progressbar" aria-label="Verificando parceiros disponíveis"></div>
+      </div>
+
+      <div id="resultado" hidden>
+        <p class="reserva" id="reserva">
+          <span id="reserva-texto">Seu atendimento fica reservado por 15 minutos</span>
+          <time class="reserva__tempo" id="reserva-tempo">15:00</time>
+        </p>
+
+        <div class="prova-social">
+          <p class="depoimento" id="depoimento"></p>
+          <p class="prova-social__linha" id="prova-social"></p>
+        </div>
+
+        <p class="ajuda" id="resultado-nota"></p>
+        <ul class="parceiros" id="parceiros"></ul>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="aviso">O quiz precisa de JavaScript. <a class="link" href="index.html">Ver os documentos disponíveis</a>.</p>
+  </noscript>
+</body>
+</html>

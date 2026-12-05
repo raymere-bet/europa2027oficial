@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio pelo Mundo — Libere o seu atendimento</title>
+  <meta name="description" content="Pague a taxa de serviço de 15 € por transferência SEPA, envie o comprovante e aguarde a verificação. O restante só é acertado depois de receber.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/logo.png" type="image/png" sizes="32x32">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Trio pelo Mundo">
+  <meta property="og:title" content="Trio pelo Mundo — Libere o seu atendimento">
+  <meta property="og:description" content="Taxa de serviço de 15 € por transferência SEPA. O restante só é acertado depois de receber.">
+  <meta property="og:image" content="img/wise.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pagamento.css">
+  <script src="pagamento.js" defer></script>
+</head>
+<body>
+  <div class="barra-vagas">
+    <p>Receba primeiro. Pague depois.</p>
+  </div>
+
+  <main class="pagina">
+    <header class="cabecalho">
+      <a class="cabecalho__marca" href="index.html" aria-label="Trio pelo Mundo — página inicial">
+        <img src="img/logo.png" alt="Trio pelo Mundo" width="44" height="44" decoding="async">
+      </a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <a class="menu__link" href="index.html#sobre">QUEM SOMOS NÓS</a>
+        <a class="menu__link" href="index.html#suporte">SUPORTE</a>
+        <a class="menu__link" href="index.html#parceiro">QUERO SER PARCEIRO</a>
+      </nav>
+    </header>
+
+    <section id="pagamento" aria-labelledby="titulo-pagamento">
+      <h1 class="titulo-pagamento" id="titulo-pagamento">Libere o seu atendimento</h1>
+      <p class="explicacao">A taxa de serviço é de 15 €, paga por transferência SEPA. É a nossa taxa de intermediação com os parceiros. O restante só é acertado depois de receber.</p>
+
+      <dl class="banco" id="banco">
+        <div class="banco__linha">
+          <dt>Nome</dt>
+          <dd><span id="v-nome">daniel raymere barros da silva</span><button class="copiar" type="button" data-copia="v-nome" aria-label="Copiar nome do titular">Copiar</button></dd>
+        </div>
+        <div class="banco__linha">
+          <dt>IBAN</dt>
+          <dd><span id="v-iban">BE83 9679 7654 2715</span><button class="copiar" type="button" data-copia="v-iban" aria-label="Copiar IBAN">Copiar</button></dd>
+        </div>
+        <div class="banco__linha">
+          <dt>Swift/BIC</dt>
+          <dd><span id="v-swift">TRWIBEB1XXX</span><button class="copiar" type="button" data-copia="v-swift" aria-label="Copiar código Swift ou BIC">Copiar</button></dd>
+        </div>
+        <div class="banco__linha">
+          <dt>Banco</dt>
+          <dd><span id="v-banco">Wise, Rue du Trône 100, 3rd floor, Brussels, 1050, Belgium</span><button class="copiar" type="button" data-copia="v-banco" aria-label="Copiar endereço do banco">Copiar</button></dd>
+        </div>
+        <div class="banco__linha">
+          <dt>Montante</dt>
+          <dd><span id="v-montante">15,00 €</span><button class="copiar" type="button" data-copia="v-montante" aria-label="Copiar montante">Copiar</button></dd>
+        </div>
+        <div class="banco__linha">
+          <dt>Referência</dt>
+          <dd><span id="v-referencia">—</span><button class="copiar" type="button" data-copia="v-referencia" aria-label="Copiar referência">Copiar</button></dd>
+        </div>
+      </dl>
+
+      <img class="comprovativo-banco" src="img/wise.png" alt="Dados do titular da conta Wise que recebe a transferência" width="800" height="450" decoding="async">
+
+      <h2 class="subtitulo">Como pagar</h2>
+      <ol class="passos">
+        <li>Abra o aplicativo do seu banco.</li>
+        <li>Escolha a opção de transferência SEPA.</li>
+        <li>Cole o IBAN e o montante de 15,00 €.</li>
+        <li>Confirme o pagamento e guarde o comprovante.</li>
+      </ol>
+
+      <h2 class="subtitulo">Comprovante</h2>
+      <div class="envio">
+        <input class="envio__campo" id="comprovante" type="file" accept="image/*">
+        <label class="envio__alvo" id="envio-alvo" for="comprovante">
+          <svg class="envio__icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          <span>Envie o print do comprovante</span>
+        </label>
+
+        <div class="previa" id="previa" hidden>
+          <img id="previa-img" alt="Prévia do comprovante enviado" decoding="async">
+          <label class="trocar" for="comprovante">Trocar imagem</label>
+        </div>
+      </div>
+
+      <button class="cta" id="confirmar" type="button" disabled>Já fiz o pagamento</button>
+    </section>
+
+    <section class="verificacao-final" id="verificacao-final" hidden aria-live="polite">
+      <div class="giro" aria-hidden="true"></div>
+      <h1 class="titulo-pagamento" tabindex="-1">Estamos verificando o pagamento</h1>
+      <p class="explicacao">Não feche esta página<span class="pontos-finais" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="explicacao">Esta página precisa de JavaScript. <a class="link" href="index.html">Voltar ao início</a>.</p>
+  </noscript>
+</body>
+</html>
